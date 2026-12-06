@@ -1,0 +1,5 @@
+payment_type,canceled,delivered,other,shipped
+boleto,95,19191,289,209
+credit_card,440,73934,904,847
+debit_card,7,1483,14,22
+voucher,80,1861,24,29

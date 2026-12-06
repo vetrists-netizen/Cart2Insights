@@ -1,0 +1,9 @@
+table,column,min,median,max,outliers_iqr,pct_outliers
+order_items,price,0.85,74.99,6735.0,8427,7.48
+order_items,freight_value,0.0,16.26,409.68,12134,10.77
+payments,payment_value,0.0,100.0,13664.08,7981,7.68
+payments,payment_installments,0.0,1.0,24.0,6313,6.08
+products,product_weight_g,0.0,700.0,40425.0,4551,13.81
+products,product_length_cm,7.0,25.0,105.0,1380,4.19
+products,product_height_cm,2.0,13.0,105.0,1892,5.74
+products,product_width_cm,6.0,20.0,118.0,912,2.77

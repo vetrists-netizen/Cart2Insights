@@ -1,0 +1,52 @@
+{
+  "ttest": {
+    "hypotheses": "H0: mean review score (delayed) >= mean (on-time); H1: delayed < on-time (one-sided)",
+    "shapiro_p_late": 6.188420595830965e-64,
+    "shapiro_p_ontime": 9.982155832184598e-73,
+    "n_late": 7615,
+    "n_ontime": 87689,
+    "mean_late": 2.563887065003283,
+    "mean_ontime": 4.295898003170295,
+    "levene_p": 0.0,
+    "equal_var": false,
+    "t_stat": -89.32738623843399,
+    "p_value": 0.0,
+    "mannwhitney_p": 0.0,
+    "cohens_d": -1.4501896617138648,
+    "reject_h0": true
+  },
+  "anova": {
+    "hypotheses": "H0: mean order value is equal across all product categories; H1: at least one category mean differs",
+    "n_categories": 43,
+    "n_orders": 95936,
+    "levene_p": 0.0,
+    "f_stat": 116.21210405231037,
+    "p_value": 0.0,
+    "f_stat_log": 268.75564320746776,
+    "p_value_log": 0.0,
+    "kruskal_p": 0.0,
+    "eta_squared": 0.048434247010315644,
+    "highest": "Home Appliances 2",
+    "highest_mean": 524.2360173160173,
+    "lowest": "Electronics",
+    "lowest_mean": 80.53565268987342,
+    "reject_h0": true
+  },
+  "chi2": {
+    "hypotheses": "H0: payment method and order status are independent; H1: they are associated",
+    "n": 99429,
+    "chi2": 393.4673477577659,
+    "dof": 9,
+    "p_value": 3.3910784851081926e-79,
+    "cramers_v": 0.03631927627006852,
+    "min_expected": 9.546228967403875,
+    "cells_below_5": 0,
+    "cancel_rate_pct": {
+      "boleto": 0.48,
+      "credit_card": 0.58,
+      "debit_card": 0.46,
+      "voucher": 4.01
+    },
+    "reject_h0": true
+  }
+}
